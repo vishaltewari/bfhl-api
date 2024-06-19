@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    display: flex;
+    /* justify-content:space-between; */
+    background-color: rgb(40, 101, 176);
+    /* max-width: 60vw;
+    margin: auto; */
+    height: 55px;
+    
+}
+nav div{
+    margin-top: 4px;
+    /* margin-right: 20px; */
+}
+nav a{
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+.emblem{
+    font-size: 33.986px;
+    padding-top: .3125rem;
+    padding-bottom: .3125rem;
+    font-family:'Times New Roman', Times, serif;
+    color: rgb(248,249,250);
+    font-weight: 700;
+    line-height: 40.7832px;
+    margin-left: 20px;
+}
+.campus{
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(248,249,250);
+    padding-top: .99rem;
+    padding-bottom: .5rem;
+    margin-left: 20px;
+}
+nav div img{
+    position: relative; 
+}
+.first{
+        text-align: center;  
+        margin-top: 15px;
+        margin-bottom: 18px;
+        font-family:sans-serif;
+        font-size: 28px;
+        font-weight: 550;
+        color: rgb(40, 101, 176);
+}
+.second{
+    text-align: center;
+    max-width: 70vw;
+    position: relative;
+    left:150px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family:sans-serif ;
+}
+.second h4{
+     font-family:sans-serif;
+     font-weight: 400;
+}
+
+
+.box{
+    display: flex;
+    margin-top: 36px;
+    justify-content: space-evenly;
+    align-items: center;
+     margin-left: 10px;
+     
+    gap: 20px; 
+}
+.box1{
+    width:22%;
+    border: 1px solid rgba(0, 0, 0, .125);
+    border-radius: 0.25rem;
+    box-sizing: border-box;
+    box-shadow: 5px 5px 5px #edebeb;
+    height: 180px;
+    text-align:justify;  
+}
+.box1 img{
+
+   position: relative;
+   left:120px;
+   /* top:30px */
+}
+.box1 p{
+    /* position: relative;
+    left:96px; */
+    text-align: center;
+}
+.boxes{
+    /* margin-top: 12px; */
+    /* border: 1px solid red; */
+    width: 97vw;
+    display: flex;
+    
+    margin-top: 27px;
+    justify-content: space-between;
+    align-items: center;
+     margin-left: 24px;
+     
+    gap: 20px; 
+}
+.boxe{
+    border: 1px solid rgba(0, 0, 0, .125);
+    border-radius: 0.25rem;
+    box-shadow: 5px 5px 5px #edebeb;
+    width:50%;
+    
+}
+.char{
+    height: 316px;
+    /* margin-top: -4px; */
+}
+.spotlight{
+    height: 278px;
+    /* margin-top: -4px; */
+    position: relative;
+    bottom: 18px;
+}
+
+.charnav{
+    background-color: rgba(42, 40, 40, 0.03);
+    color: rgb(144,12,63);
+    height: 40px;
+    /* margin: 0px; */
+    font-weight: 700;
+}
+.charnav p{
+    position: relative;
+    top: 9px;
+    left:11px;
+}
+.decor{
+    margin: 0;
+    
+    height: 3px;
+    width: 100%;
+}
+.chardecor{
+    background-color: rgb(108, 36, 5);
+}
+.sdecor{
+    background-color: rgb(60, 141, 188);
+}
+.edecor{
+    background-color: rgb(212, 172, 13);
+}
+.pdecor{
+    background-color: #18ad4c;
+}
+.adecor{
+    background-color: rgb(93, 173, 226);
+}
+.charcontent{
+    margin-top: 25px;
+    margin-left: 50px;
+}
+.charcontent ul li{
+    max-width:90vw;
+    font-family:sans-serif;
+    font-size: 12.25px;
+    font-weight: 700;
+}
+.seperation{
+    height: 1px;
+    background-color: rgba(27, 25, 25, 0.192)	;
+    width: 700px;
+    position: relative;
+    left:19px;
+    top: 10px;
+}
+.charnav span{
+    position: relative;
+    top: 9px;
+    left:11px
+}
+span.mcon{
+  position: relative;
+  left:600px;
+}
+.altcontent ul li a{
+    color: black;
+    font-size: 10.7188px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 500;
+}
+.links{
+    margin-top: 20px;
+}
+.linkbox{
+    display: flex;
+    justify-content: space-around;
+}
+.linkbox p{
+    text-align: center;
+}
+.fi{
+    color: #0d6efd;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: sans-serif;
+}
+.footer{
+    background-color: rgb(40, 101, 176);
+    color: white;
+    text-align: center;
+    font-size: 12.25px;
+    font-weight: 400;
+    height: 25px;
+    position: sticky;
+    bottom: 0;
+}
+.footer p{
+    padding-top: 5px;
+}
