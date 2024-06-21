@@ -9,6 +9,7 @@
     /* max-width: 60vw;
     margin: auto; */
     height: 55px;
+    flex-wrap: wrap;
     
 }
 nav div{
